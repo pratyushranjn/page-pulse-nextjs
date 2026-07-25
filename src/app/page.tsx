@@ -44,12 +44,10 @@ export default function Home() {
       <div className="mx-auto max-w-5xl rounded-xl border border-slate-800 bg-slate-900 p-8 shadow-lg">
 
         <div className="mb-8 text-center">
-          <h1 className="text-4xl font-bold text-blue-400">
-            Page Pulse
-          </h1>
+          <h1 className="text-5xl font-bold">Page Pulse</h1>
 
-          <p className="mt-2 text-slate-400">
-            Analyze any website's SEO basics in seconds
+          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+            Analyze any website in seconds.
           </p>
         </div>
 
